@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ivan Frei
 
-<!--
-**ivanfrei/ivanfrei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na UNIP, com foco em cibersegurança.
+Programo principalmente em Python.
 
-Here are some ideas to get you started:
+## Stack
+Python · Linux · Git · Redes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+- **[mini-soc](#)** — SOC caseiro em Linux com Suricata e Grafana:
+  coleta logs de host, gera dashboards e correlaciona eventos de rede.
+
+## Contato
+- E-mail: seu@email.com
+- LinkedIn: [seu-perfil](#)

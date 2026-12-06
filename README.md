@@ -1,4 +1,4 @@
-# Ivan Frei
+# Ivan Freitas
 
 Estudante de Ciência da Computação na UNIP, com foco em cibersegurança.
 Programo principalmente em Python.

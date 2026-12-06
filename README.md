@@ -12,4 +12,4 @@ Python · Linux · Git · Redes
 
 ## Contato
 - E-mail: ivanfreitas@gmail.com
-- LinkedIn: [seu-perfil](#)
+- LinkedIn: www.linkedin.com/in/ivan-guagliardi-de-freitas

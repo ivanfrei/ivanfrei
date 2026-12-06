@@ -11,5 +11,5 @@ Python · Linux · Git · Redes
   coleta logs de host, gera dashboards e correlaciona eventos de rede.
 
 ## Contato
-- E-mail: seu@email.com
+- E-mail: ivanfreitas@gmail.com
 - LinkedIn: [seu-perfil](#)
